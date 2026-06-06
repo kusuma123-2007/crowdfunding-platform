@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Crowdfunding Platform</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+    <div class="hero-text">
+
+        <h1>🚀 Crowdfunding Platform</h1>
+
+        <p class="subtitle">
+        Support innovative ideas and help projects reach their funding goals.
+        Turn dreams into reality through community contributions.
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/hero.jpg"
+        alt="Crowdfunding">
+
+    </div>
+
+</div>
+
+<!-- Categories Section -->
+
+<section class="categories">
+
+<h2>Popular Funding Categories</h2>
+
+<div class="category-container">
+
+    <div class="category-card">
+
+        <img src="images/startup.jpg"
+        alt="Startup">
+
+        <h3>🚀 Startup Funding</h3>
+
+        <p>
+        Help innovative startups launch and grow.
+        </p>
+
+    </div>
+
+    <div class="category-card">
+
+        <img src="images/education.jpg"
+        alt="Education">
+
+        <h3>📚 Education Support</h3>
+
+        <p>
+        Fund scholarships and educational initiatives.
+        </p>
+
+    </div>
+
+    <div class="category-card">
+
+        <img src="images/healthcare.jpg"
+        alt="Healthcare">
+
+        <h3>🏥 Healthcare Projects</h3>
+
+        <p>
+        Support medical and healthcare campaigns.
+        </p>
+
+    </div>
+
+    <div class="category-card">
+
+        <img src="images/environment.jpg"
+        alt="Environment">
+
+        <h3>🌱 Environment Initiatives</h3>
+
+        <p>
+        Promote sustainability and environmental causes.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- Create Project -->
+
+<h2>Create New Project</h2>
+
+<div class="form-section">
+
+<input
+type="text"
+id="projectName"
+placeholder="Project Name">
+
+<input
+type="number"
+id="goalAmount"
+placeholder="Funding Goal ₹">
+
+<button type="button" onclick="createProject()">
+Create Project
+</button>
+
+</div>
+
+<!-- Active Projects -->
+
+<h2>Active Projects</h2>
+
+<div id="projects">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
